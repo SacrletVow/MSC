@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: msc-order
+  cloud:
+    nacos:
+      discovery:
+        enabled: false
+      config:
+        enabled: false
