@@ -1,0 +1,14 @@
+spring:
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 10.60.22.1:8848
+        namespace: 6c9daacc-065f-456c-b0aa-9896dfb17669
+        username: nacos
+        password: Co!hw@xc25Dev
+        group: DEFAULT_GROUP
+      config:
+        server-addr: 10.60.23.1:8848
+        namespace: 6c9daacc-065f-456c-b0aa-9896dfb17669
+        username: nacos
+        password: Co!hw@xc25Dev
