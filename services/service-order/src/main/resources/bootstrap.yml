@@ -2,6 +2,30 @@ server:
   port: 8081
 spring:
   application:
-    name: mscOrder
+    name: jwp-msc
   profiles:
     active: dev
+
+logging:
+  level:
+    com.alibaba.nacos: DEBUG
+    com.alibaba.nacos.client.config: DEBUG
+    com.alibaba.nacos.client.config.impl: DEBUG
+    org.springframework.cloud.alibaba.nacos: DEBUG
+    org.springframework.cloud.alibaba.nacos.client: DEBUG
+    org.springframework.cloud.alibaba.nacos.config: DEBUG
+    org.springframework.cloud.alibaba.nacos.registry: DEBUG
+
+debug: true
+
+jasypt:
+  encryptor:
+    # 密码盐值禁止直接出现在配置文件中
+    # 加密算法设置
+    password: JF##test@2024&
+    algorithm: PBEWithHMACSHA512AndAES_256
+    iv-generator-classname: org.jasypt.iv.RandomIvGenerator
+    salt-generator-classname: org.jasypt.salt.RandomSaltGenerator
+
+
+

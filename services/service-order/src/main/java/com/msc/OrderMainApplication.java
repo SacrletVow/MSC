@@ -10,6 +10,6 @@ public class OrderMainApplication {
     public static void main(String[] args) {
         ConfigurableApplicationContext context = SpringApplication.run(OrderMainApplication.class, args);
         System.out.println("Nacos配置: " +
-                context.getEnvironment().getProperty("spring.cloud.nacos.config.server-addr"));
+                context.getEnvironment().getProperty("spring.cloud.nacos.config.username"));
     }
 }

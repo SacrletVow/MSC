@@ -1,8 +1,7 @@
 package com.msc.service.impl;
 
-import com.msc.config.OrderConfig;
+import com.msc.properties.OrderProperties;
 import com.msc.service.OrderService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.Random;
@@ -17,7 +16,7 @@ public class OrderServiceImpl implements OrderService {
     }
 
     @Override
-    public OrderConfig getOrderConfig() {
+    public OrderProperties getOrderConfig() {
         return null;
     }
 }

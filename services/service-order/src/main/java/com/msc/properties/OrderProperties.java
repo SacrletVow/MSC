@@ -1,17 +1,15 @@
-package com.msc.config;
+package com.msc.properties;
 
-import com.alibaba.nacos.api.config.annotation.NacosValue;
 import lombok.Data;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.context.properties.ConfigurationProperties;
-import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
+@ConfigurationProperties(prefix = "order")
 @Data
-public class OrderConfig {
+public class OrderProperties {
 
-    private String serverAddr;
+    private String server;
 
     private String namespace;
 
